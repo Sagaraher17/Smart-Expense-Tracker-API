@@ -41,6 +41,7 @@ Expense-Tracker-App
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── AI_notes.md
 ├── data
 │   └── cleaned_expenses.csv
 └── screenshots
@@ -53,7 +54,7 @@ Expense-Tracker-App
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Expense-Tracker-App.git
+git clone (https://github.com/Sagaraher17/Smart-Expense-Tracker-API.git)
 ```
 
 Go to project folder
@@ -79,30 +80,25 @@ streamlit run app.py
 ## 📷 Dashboard Preview
 
 ### Dashboard
-
-> Add your screenshot here
-
 ```
-screenshots/dashboard.png
+screenshots/expense_dashboard.png
 ```
 
 ### Charts
-
-> Add your screenshot here
-
 ```
 screenshots/charts.png
+screenshots/charts(2).png
 ```
 
-### Add Expense
-
-> Add your screenshot here
-
+### Add Expense & delete
 ```
-screenshots/add_expense.png
+screenshots/add_or_delete_expense.png
 ```
 
+### Project Summary
 ---
+screenshots/project_summary.png
+```
 
 ## 🎯 Future Improvements
 
@@ -119,7 +115,7 @@ screenshots/add_expense.png
 **Sagar Aher**
 
 GitHub:
-https://github.com/yourusername
+(https://github.com/Sagaraher17)
 
 LinkedIn:
-https://linkedin.com/in/yourprofile
+(https://www.linkedin.com/in/sagar-aher-b86a45248)
