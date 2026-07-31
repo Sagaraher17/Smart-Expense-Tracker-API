@@ -1,0 +1,17 @@
+ID,Date,Category,Description,Amount,PaymentMethod,Type,Month,Day,Weekday
+1,2026-01-01 00:00:00,Salary,Monthly Salary,50000.0,Bank Transfer,Income,January,1,Thursday
+2,2026-01-02 00:00:00,Food,Lunch,250.0,Upi,Expense,January,2,Friday
+3,2026-01-03 00:00:00,Transport,Uber Ride,320.0,Credit Card,Expense,January,3,Saturday
+4,2026-01-04 00:00:00,Rent,Apartment Rent,12000.0,Bank Transfer,Expense,January,4,Sunday
+5,2026-01-05 00:00:00,Shopping,Clothes,1800.0,Credit Card,Expense,January,5,Monday
+6,2026-01-06 00:00:00,Bills,Electricity Bill,1500.0,Upi,Expense,January,6,Tuesday
+7,2026-01-07 00:00:00,Entertainment,Movie,600.0,Debit Card,Expense,January,7,Wednesday
+8,2026-01-08 00:00:00,Healthcare,Medicine,900.0,Cash,Expense,January,8,Thursday
+9,2026-01-09 00:00:00,Food,Dinner,450.0,Upi,Expense,January,9,Friday
+10,2026-01-10 00:00:00,Investment,Mutual Fund,5000.0,Bank Transfer,Expense,January,10,Saturday
+11,2026-01-11 00:00:00,Salary,Freelance Work,8000.0,Bank Transfer,Income,January,11,Sunday
+12,2026-01-12 00:00:00,Travel,Bus Ticket,180.0,Cash,Expense,January,12,Monday
+13,2026-01-13 00:00:00,Education,Python Course,2500.0,Credit Card,Expense,January,13,Tuesday
+14,2026-01-14 00:00:00,Food,Breakfast,120.0,Cash,Expense,January,14,Wednesday
+15,2026-01-15 00:00:00,Bills,Internet Bill,900.0,Upi,Expense,January,15,Thursday
+16,2026-07-31,Food,ffff,1000.0,Cash,Expense,July,31,Friday
